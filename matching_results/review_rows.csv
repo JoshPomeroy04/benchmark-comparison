@@ -1,0 +1,213 @@
+benchmark_source,benchmark_metric,reason,input_line,source,metric,snapshot_date,raw_model_name,model_id,effort,score,source_url,evaluation_date,reported_rank,tools,agent_framework,evaluation_setup,score_direction
+ARC-AGI-3 (Standard),RHAE,absent_from_benchmark,7,Arena,arena_rating,2026-11-23,Claude Fable 5 (High),claude-fable-5,high,1504.0,,,,unknown,unknown,unknown,higher
+ARC-AGI-3 (Standard),RHAE,absent_from_benchmark,87,Arena,arena_rating,2026-12-10,Claude Fable 5 (High),claude-fable-5,high,1504.0,,,,unknown,unknown,unknown,higher
+ARC-AGI-3 (Standard),RHAE,absent_from_benchmark,10,Arena,arena_rating,2026-11-23,Claude Fable 5.1 (Max),claude-fable-5.1,max,1502.0,,,,unknown,unknown,unknown,higher
+ARC-AGI-3 (Standard),RHAE,absent_from_benchmark,90,Arena,arena_rating,2026-12-10,Claude Fable 5.1 (Max),claude-fable-5.1,max,1502.0,,,,unknown,unknown,unknown,higher
+ARC-AGI-3 (Standard),RHAE,absent_from_benchmark,8,Arena,arena_rating,2026-11-23,Claude Opus 4.6 (High),claude-opus-4.6,high,1503.0,,,,unknown,unknown,unknown,higher
+ARC-AGI-3 (Standard),RHAE,absent_from_benchmark,88,Arena,arena_rating,2026-12-10,Claude Opus 4.6 (High),claude-opus-4.6,high,1503.0,,,,unknown,unknown,unknown,higher
+ARC-AGI-3 (Standard),RHAE,absent_from_benchmark,11,Arena,arena_rating,2026-11-23,Claude Opus 4.7 (High),claude-opus-4.7,high,1501.0,,,,unknown,unknown,unknown,higher
+ARC-AGI-3 (Standard),RHAE,absent_from_benchmark,91,Arena,arena_rating,2026-12-10,Claude Opus 4.7 (High),claude-opus-4.7,high,1501.0,,,,unknown,unknown,unknown,higher
+ARC-AGI-3 (Standard),RHAE,absent_from_arena,40,ARC-AGI-3 (Standard),RHAE,2026-11-23,Claude Opus 5,claude-opus-5,unknown,30.2,,,,unknown,unknown,unknown,higher
+ARC-AGI-3 (Standard),RHAE,absent_from_arena,120,ARC-AGI-3 (Standard),RHAE,2026-12-10,Claude Opus 5,claude-opus-5,unknown,30.2,,,,unknown,unknown,unknown,higher
+ARC-AGI-3 (Standard),RHAE,absent_from_benchmark,6,Arena,arena_rating,2026-11-23,Claude Opus 5.5 (High),claude-opus-5.5,high,1507.0,,,,unknown,unknown,unknown,higher
+ARC-AGI-3 (Standard),RHAE,absent_from_benchmark,86,Arena,arena_rating,2026-12-10,Claude Opus 5.5 (High),claude-opus-5.5,high,1507.0,,,,unknown,unknown,unknown,higher
+ARC-AGI-3 (Standard),RHAE,absent_from_arena,41,ARC-AGI-3 (Standard),RHAE,2026-11-23,Claude Sonnet 5.5,claude-sonnet-5.5,unknown,24.3,,,,unknown,unknown,unknown,higher
+ARC-AGI-3 (Standard),RHAE,absent_from_arena,121,ARC-AGI-3 (Standard),RHAE,2026-12-10,Claude Sonnet 5.5,claude-sonnet-5.5,unknown,24.3,,,,unknown,unknown,unknown,higher
+ARC-AGI-3 (Standard),RHAE,absent_from_benchmark,4,Arena,arena_rating,2026-11-23,Gemini 4 Neon (High),gemini-4-neon,high,1512.0,,,,unknown,unknown,unknown,higher
+ARC-AGI-3 (Standard),RHAE,absent_from_benchmark,84,Arena,arena_rating,2026-12-10,Gemini 4 Neon (High),gemini-4-neon,high,1512.0,,,,unknown,unknown,unknown,higher
+ARC-AGI-3 (Standard),RHAE,absent_from_arena,36,ARC-AGI-3 (Standard),RHAE,2026-11-23,GPT-6 Astra,gpt-6-astra,unknown,62.7,,,,unknown,unknown,unknown,higher
+ARC-AGI-3 (Standard),RHAE,absent_from_arena,116,ARC-AGI-3 (Standard),RHAE,2026-12-10,GPT-6 Astra,gpt-6-astra,unknown,62.7,,,,unknown,unknown,unknown,higher
+ARC-AGI-3 (Standard),RHAE,absent_from_arena,38,ARC-AGI-3 (Standard),RHAE,2026-11-23,GPT-6.1 Sol,gpt-6.1-sol,unknown,52.7,,,,unknown,unknown,unknown,higher
+ARC-AGI-3 (Standard),RHAE,absent_from_arena,118,ARC-AGI-3 (Standard),RHAE,2026-12-10,GPT-6.1 Sol,gpt-6.1-sol,unknown,52.7,,,,unknown,unknown,unknown,higher
+ARC-AGI-3 (Standard),RHAE,absent_from_arena,34,ARC-AGI-3 (Standard),RHAE,2026-11-23,GPT-6.2 Astra,gpt-6.2-astra,unknown,70.3,,,,unknown,unknown,unknown,higher
+ARC-AGI-3 (Standard),RHAE,absent_from_arena,114,ARC-AGI-3 (Standard),RHAE,2026-12-10,GPT-6.2 Astra,gpt-6.2-astra,unknown,70.3,,,,unknown,unknown,unknown,higher
+ARC-AGI-3 (Standard),RHAE,absent_from_arena,37,ARC-AGI-3 (Standard),RHAE,2026-11-23,GPT-6.2 Sol,gpt-6.2-sol,unknown,54.9,,,,unknown,unknown,unknown,higher
+ARC-AGI-3 (Standard),RHAE,absent_from_arena,117,ARC-AGI-3 (Standard),RHAE,2026-12-10,GPT-6.2 Sol,gpt-6.2-sol,unknown,54.9,,,,unknown,unknown,unknown,higher
+ARC-AGI-3 (Standard),RHAE,absent_from_benchmark,5,Arena,arena_rating,2026-11-23,Muse Wonder (Max),muse-wonder,max,1512.0,,,,unknown,unknown,unknown,higher
+ARC-AGI-3 (Standard),RHAE,absent_from_benchmark,85,Arena,arena_rating,2026-12-10,Muse Wonder (Max),muse-wonder,max,1512.0,,,,unknown,unknown,unknown,higher
+ARC-AGI-3 (Standard),RHAE,absent_from_arena,33,ARC-AGI-3 (Standard),RHAE,2026-11-23,Tufa Labs,tufa-labs,unknown,72.6,,,,unknown,unknown,unknown,higher
+ARC-AGI-3 (Standard),RHAE,absent_from_arena,113,ARC-AGI-3 (Standard),RHAE,2026-12-10,Tufa Labs,tufa-labs,unknown,72.6,,,,unknown,unknown,unknown,higher
+GPQA Diamond,accuracy,absent_from_benchmark,7,Arena,arena_rating,2026-11-23,Claude Fable 5 (High),claude-fable-5,high,1504.0,,,,unknown,unknown,unknown,higher
+GPQA Diamond,accuracy,absent_from_benchmark,87,Arena,arena_rating,2026-12-10,Claude Fable 5 (High),claude-fable-5,high,1504.0,,,,unknown,unknown,unknown,higher
+GPQA Diamond,accuracy,absent_from_benchmark,10,Arena,arena_rating,2026-11-23,Claude Fable 5.1 (Max),claude-fable-5.1,max,1502.0,,,,unknown,unknown,unknown,higher
+GPQA Diamond,accuracy,absent_from_benchmark,90,Arena,arena_rating,2026-12-10,Claude Fable 5.1 (Max),claude-fable-5.1,max,1502.0,,,,unknown,unknown,unknown,higher
+GPQA Diamond,accuracy,benchmark_incomplete_scores_or_settings,25,GPQA Diamond,accuracy,2026-11-23,Anthropic: Claude Fable 5.2,claude-fable-5.2,unknown,94.9,,,,unknown,unknown,unknown,higher
+GPQA Diamond,accuracy,benchmark_incomplete_scores_or_settings,108,GPQA Diamond,accuracy,2026-12-10,"Claude Fable 5.2 (with fallback, max)",claude-fable-5.2,max,96.0,,,,unknown,unknown,unknown,higher
+GPQA Diamond,accuracy,benchmark_incomplete_scores_or_settings,9,Arena,arena_rating,2026-11-23,Claude Fable 5.2 (Max),claude-fable-5.2,max,1502.0,,,,unknown,unknown,unknown,higher
+GPQA Diamond,accuracy,benchmark_incomplete_scores_or_settings,89,Arena,arena_rating,2026-12-10,Claude Fable 5.2 (Max),claude-fable-5.2,max,1502.0,,,,unknown,unknown,unknown,higher
+GPQA Diamond,accuracy,absent_from_benchmark,8,Arena,arena_rating,2026-11-23,Claude Opus 4.6 (High),claude-opus-4.6,high,1503.0,,,,unknown,unknown,unknown,higher
+GPQA Diamond,accuracy,absent_from_benchmark,88,Arena,arena_rating,2026-12-10,Claude Opus 4.6 (High),claude-opus-4.6,high,1503.0,,,,unknown,unknown,unknown,higher
+GPQA Diamond,accuracy,absent_from_benchmark,11,Arena,arena_rating,2026-11-23,Claude Opus 4.7 (High),claude-opus-4.7,high,1501.0,,,,unknown,unknown,unknown,higher
+GPQA Diamond,accuracy,absent_from_benchmark,91,Arena,arena_rating,2026-12-10,Claude Opus 4.7 (High),claude-opus-4.7,high,1501.0,,,,unknown,unknown,unknown,higher
+GPQA Diamond,accuracy,absent_from_benchmark,6,Arena,arena_rating,2026-11-23,Claude Opus 5.5 (High),claude-opus-5.5,high,1507.0,,,,unknown,unknown,unknown,higher
+GPQA Diamond,accuracy,absent_from_benchmark,86,Arena,arena_rating,2026-12-10,Claude Opus 5.5 (High),claude-opus-5.5,high,1507.0,,,,unknown,unknown,unknown,higher
+GPQA Diamond,accuracy,benchmark_incomplete_scores_or_settings | absent_from_arena,110,GPQA Diamond,accuracy,2026-12-10,Claude Sonnet 5.5 (max),claude-sonnet-5.5,max,95.6,,,,unknown,unknown,unknown,higher
+GPQA Diamond,accuracy,benchmark_incomplete_scores_or_settings | absent_from_arena,26,GPQA Diamond,accuracy,2026-11-23,Google: Gemini 3.1 Pro Preview,gemini-3.1-pro-preview,unknown,94.5,,,,unknown,unknown,unknown,higher
+GPQA Diamond,accuracy,benchmark_incomplete_scores_or_settings | absent_from_arena,31,GPQA Diamond,accuracy,2026-11-23,Google: Gemini 3.7 Flash,gemini-3.7-flash,unknown,93.9,,,,unknown,unknown,unknown,higher
+GPQA Diamond,accuracy,benchmark_incomplete_scores_or_settings | absent_from_arena,23,GPQA Diamond,accuracy,2026-11-23,Google: Gemini 3.8 Flash,gemini-3.8-flash,unknown,95.6,,,,unknown,unknown,unknown,higher
+GPQA Diamond,accuracy,benchmark_incomplete_scores_or_settings,22,GPQA Diamond,accuracy,2026-11-23,Google: Gemini 4 Argon,gemini-4-argon,unknown,96.5,,,,unknown,unknown,unknown,higher
+GPQA Diamond,accuracy,benchmark_incomplete_scores_or_settings,105,GPQA Diamond,accuracy,2026-12-10,Gemini 4 Argon (high),gemini-4-argon,high,96.4,,,,unknown,unknown,unknown,higher
+GPQA Diamond,accuracy,benchmark_incomplete_scores_or_settings,3,Arena,arena_rating,2026-11-23,Gemini 4 Argon (High),gemini-4-argon,high,1520.0,,,,unknown,unknown,unknown,higher
+GPQA Diamond,accuracy,benchmark_incomplete_scores_or_settings,83,Arena,arena_rating,2026-12-10,Gemini 4 Argon (High),gemini-4-argon,high,1520.0,,,,unknown,unknown,unknown,higher
+GPQA Diamond,accuracy,benchmark_incomplete_scores_or_settings,104,GPQA Diamond,accuracy,2026-12-10,Gemini 4 Carbon (high),gemini-4-carbon,high,96.5,,,,unknown,unknown,unknown,higher
+GPQA Diamond,accuracy,benchmark_incomplete_scores_or_settings,2,Arena,arena_rating,2026-11-23,Gemini 4 Carbon (High),gemini-4-carbon,high,1527.0,,,,unknown,unknown,unknown,higher
+GPQA Diamond,accuracy,benchmark_incomplete_scores_or_settings,82,Arena,arena_rating,2026-12-10,Gemini 4 Carbon (High),gemini-4-carbon,high,1527.0,,,,unknown,unknown,unknown,higher
+GPQA Diamond,accuracy,benchmark_incomplete_scores_or_settings | absent_from_arena,103,GPQA Diamond,accuracy,2026-12-10,Gemini 4 Hydrogen (xhigh),gemini-4-hydrogen,xhigh,96.8,,,,unknown,unknown,unknown,higher
+GPQA Diamond,accuracy,benchmark_incomplete_scores_or_settings,106,GPQA Diamond,accuracy,2026-12-10,Gemini 4 Neon (xhigh),gemini-4-neon,xhigh,96.3,,,,unknown,unknown,unknown,higher
+GPQA Diamond,accuracy,benchmark_incomplete_scores_or_settings,4,Arena,arena_rating,2026-11-23,Gemini 4 Neon (High),gemini-4-neon,high,1512.0,,,,unknown,unknown,unknown,higher
+GPQA Diamond,accuracy,benchmark_incomplete_scores_or_settings,84,Arena,arena_rating,2026-12-10,Gemini 4 Neon (High),gemini-4-neon,high,1512.0,,,,unknown,unknown,unknown,higher
+GPQA Diamond,accuracy,benchmark_incomplete_scores_or_settings | absent_from_arena,30,GPQA Diamond,accuracy,2026-11-23,OpenAI: GPT-5.5,gpt-5.5,unknown,93.9,,,,unknown,unknown,unknown,higher
+GPQA Diamond,accuracy,benchmark_incomplete_scores_or_settings | absent_from_arena,29,GPQA Diamond,accuracy,2026-11-23,OpenAI: GPT-5.6 Sol Pro,gpt-5.6-sol-pro,unknown,94.1,,,,unknown,unknown,unknown,higher
+GPQA Diamond,accuracy,benchmark_incomplete_scores_or_settings | absent_from_arena,27,GPQA Diamond,accuracy,2026-11-23,OpenAI: GPT-6 Astra,gpt-6-astra,unknown,94.4,,,,unknown,unknown,unknown,higher
+GPQA Diamond,accuracy,benchmark_incomplete_scores_or_settings | absent_from_arena,109,GPQA Diamond,accuracy,2026-12-10,GPT-6 Astra (max),gpt-6-astra,max,95.8,,,,unknown,unknown,unknown,higher
+GPQA Diamond,accuracy,benchmark_incomplete_scores_or_settings | absent_from_arena,24,GPQA Diamond,accuracy,2026-11-23,OpenAI: GPT-6 Astra Pro,gpt-6-astra-pro,unknown,95.5,,,,unknown,unknown,unknown,higher
+GPQA Diamond,accuracy,benchmark_incomplete_scores_or_settings | absent_from_arena,28,GPQA Diamond,accuracy,2026-11-23,OpenAI: GPT-6.1 Sol,gpt-6.1-sol,unknown,94.4,,,,unknown,unknown,unknown,higher
+GPQA Diamond,accuracy,benchmark_incomplete_scores_or_settings | absent_from_arena,111,GPQA Diamond,accuracy,2026-12-10,GPT-6.1 Sol (max),gpt-6.1-sol,max,95.4,,,,unknown,unknown,unknown,higher
+GPQA Diamond,accuracy,benchmark_incomplete_scores_or_settings | absent_from_arena,102,GPQA Diamond,accuracy,2026-12-10,GPT-6.2 Astra (max),gpt-6.2-astra,max,96.8,,,,unknown,unknown,unknown,higher
+GPQA Diamond,accuracy,benchmark_incomplete_scores_or_settings | absent_from_arena,107,GPQA Diamond,accuracy,2026-12-10,GPT-6.2 Sol (max),gpt-6.2-sol,max,96.2,,,,unknown,unknown,unknown,higher
+GPQA Diamond,accuracy,absent_from_benchmark,5,Arena,arena_rating,2026-11-23,Muse Wonder (Max),muse-wonder,max,1512.0,,,,unknown,unknown,unknown,higher
+GPQA Diamond,accuracy,absent_from_benchmark,85,Arena,arena_rating,2026-12-10,Muse Wonder (Max),muse-wonder,max,1512.0,,,,unknown,unknown,unknown,higher
+Humanity’s Last Exam Diamond,accuracy,absent_from_benchmark,7,Arena,arena_rating,2026-11-23,Claude Fable 5 (High),claude-fable-5,high,1504.0,,,,unknown,unknown,unknown,higher
+Humanity’s Last Exam Diamond,accuracy,absent_from_benchmark,87,Arena,arena_rating,2026-12-10,Claude Fable 5 (High),claude-fable-5,high,1504.0,,,,unknown,unknown,unknown,higher
+Humanity’s Last Exam Diamond,accuracy,absent_from_benchmark,10,Arena,arena_rating,2026-11-23,Claude Fable 5.1 (Max),claude-fable-5.1,max,1502.0,,,,unknown,unknown,unknown,higher
+Humanity’s Last Exam Diamond,accuracy,absent_from_benchmark,90,Arena,arena_rating,2026-12-10,Claude Fable 5.1 (Max),claude-fable-5.1,max,1502.0,,,,unknown,unknown,unknown,higher
+Humanity’s Last Exam Diamond,accuracy,absent_from_benchmark,8,Arena,arena_rating,2026-11-23,Claude Opus 4.6 (High),claude-opus-4.6,high,1503.0,,,,unknown,unknown,unknown,higher
+Humanity’s Last Exam Diamond,accuracy,absent_from_benchmark,88,Arena,arena_rating,2026-12-10,Claude Opus 4.6 (High),claude-opus-4.6,high,1503.0,,,,unknown,unknown,unknown,higher
+Humanity’s Last Exam Diamond,accuracy,absent_from_benchmark,11,Arena,arena_rating,2026-11-23,Claude Opus 4.7 (High),claude-opus-4.7,high,1501.0,,,,unknown,unknown,unknown,higher
+Humanity’s Last Exam Diamond,accuracy,absent_from_benchmark,91,Arena,arena_rating,2026-12-10,Claude Opus 4.7 (High),claude-opus-4.7,high,1501.0,,,,unknown,unknown,unknown,higher
+Humanity’s Last Exam Diamond,accuracy,benchmark_incomplete_scores_or_settings | absent_from_arena,79,Humanity’s Last Exam Diamond,accuracy,2026-11-23,Claude Sonnet 5.5,claude-sonnet-5.5,unknown,33.1,,,,unknown,unknown,unknown,higher
+Humanity’s Last Exam Diamond,accuracy,benchmark_incomplete_scores_or_settings,158,Humanity’s Last Exam Diamond,accuracy,2026-12-10,Gemini 4 Argon,gemini-4-argon,unknown,56.9,,,,unknown,unknown,unknown,higher
+Humanity’s Last Exam Diamond,accuracy,benchmark_incomplete_scores_or_settings,3,Arena,arena_rating,2026-11-23,Gemini 4 Argon (High),gemini-4-argon,high,1520.0,,,,unknown,unknown,unknown,higher
+Humanity’s Last Exam Diamond,accuracy,benchmark_incomplete_scores_or_settings,83,Arena,arena_rating,2026-12-10,Gemini 4 Argon (High),gemini-4-argon,high,1520.0,,,,unknown,unknown,unknown,higher
+Humanity’s Last Exam Diamond,accuracy,benchmark_incomplete_scores_or_settings | absent_from_arena,161,Humanity’s Last Exam Diamond,accuracy,2026-12-10,Gemini 4 Hydrogen,gemini-4-hydrogen,unknown,52.6,,,,unknown,unknown,unknown,higher
+Humanity’s Last Exam Diamond,accuracy,benchmark_incomplete_scores_or_settings | absent_from_arena,156,Humanity’s Last Exam Diamond,accuracy,2026-12-10,GPT-6 Astra,gpt-6-astra,unknown,59.9,,,,unknown,unknown,unknown,higher
+Humanity’s Last Exam Diamond,accuracy,benchmark_incomplete_scores_or_settings | absent_from_arena,160,Humanity’s Last Exam Diamond,accuracy,2026-12-10,GPT-6.1 Sol,gpt-6.1-sol,unknown,53.2,,,,unknown,unknown,unknown,higher
+Humanity’s Last Exam Diamond,accuracy,absent_from_arena,73,Humanity’s Last Exam Diamond,accuracy,2026-11-23,GPT-6.2 Astra,gpt-6.2-astra,unknown,66.6,,,,unknown,unknown,unknown,higher
+Humanity’s Last Exam Diamond,accuracy,absent_from_arena,153,Humanity’s Last Exam Diamond,accuracy,2026-12-10,GPT-6.2 Astra,gpt-6.2-astra,unknown,66.6,,,,unknown,unknown,unknown,higher
+Humanity’s Last Exam Diamond,accuracy,absent_from_arena,76,Humanity’s Last Exam Diamond,accuracy,2026-11-23,GPT-6.2 Sol,gpt-6.2-sol,unknown,58.3,,,,unknown,unknown,unknown,higher
+Humanity’s Last Exam Diamond,accuracy,absent_from_arena,157,Humanity’s Last Exam Diamond,accuracy,2026-12-10,GPT-6.2 Sol,gpt-6.2-sol,unknown,58.3,,,,unknown,unknown,unknown,higher
+Humanity’s Last Exam Diamond,accuracy,benchmark_incomplete_scores_or_settings | absent_from_arena,81,Humanity’s Last Exam Diamond,accuracy,2026-11-23,Grok 4.7,grok-4.7,unknown,22.8,,,,unknown,unknown,unknown,higher
+Humanity’s Last Exam Diamond,accuracy,benchmark_incomplete_scores_or_settings | absent_from_arena,80,Humanity’s Last Exam Diamond,accuracy,2026-11-23,Kimi K3.1 Pro,kimi-k3.1-pro,unknown,29.5,,,,unknown,unknown,unknown,higher
+Humanity’s Last Exam Diamond,accuracy,benchmark_incomplete_scores_or_settings,78,Humanity’s Last Exam Diamond,accuracy,2026-11-23,Muse Wonder,muse-wonder,unknown,34.7,,,,unknown,unknown,unknown,higher
+Humanity’s Last Exam Diamond,accuracy,benchmark_incomplete_scores_or_settings,5,Arena,arena_rating,2026-11-23,Muse Wonder (Max),muse-wonder,max,1512.0,,,,unknown,unknown,unknown,higher
+Humanity’s Last Exam Diamond,accuracy,benchmark_incomplete_scores_or_settings,85,Arena,arena_rating,2026-12-10,Muse Wonder (Max),muse-wonder,max,1512.0,,,,unknown,unknown,unknown,higher
+LiveBench 2.0,score,absent_from_benchmark,7,Arena,arena_rating,2026-11-23,Claude Fable 5 (High),claude-fable-5,high,1504.0,,,,unknown,unknown,unknown,higher
+LiveBench 2.0,score,absent_from_benchmark,87,Arena,arena_rating,2026-12-10,Claude Fable 5 (High),claude-fable-5,high,1504.0,,,,unknown,unknown,unknown,higher
+LiveBench 2.0,score,no_shared_effort,53,LiveBench 2.0,score,2026-11-23,Claude Fable 5.2 (xhigh),claude-fable-5.2,xhigh,84.9,,,,unknown,unknown,unknown,higher
+LiveBench 2.0,score,no_shared_effort,133,LiveBench 2.0,score,2026-12-10,Claude Fable 5.2 (xhigh),claude-fable-5.2,xhigh,84.9,,,,unknown,unknown,unknown,higher
+LiveBench 2.0,score,no_shared_effort,9,Arena,arena_rating,2026-11-23,Claude Fable 5.2 (Max),claude-fable-5.2,max,1502.0,,,,unknown,unknown,unknown,higher
+LiveBench 2.0,score,no_shared_effort,89,Arena,arena_rating,2026-12-10,Claude Fable 5.2 (Max),claude-fable-5.2,max,1502.0,,,,unknown,unknown,unknown,higher
+LiveBench 2.0,score,absent_from_benchmark,8,Arena,arena_rating,2026-11-23,Claude Opus 4.6 (High),claude-opus-4.6,high,1503.0,,,,unknown,unknown,unknown,higher
+LiveBench 2.0,score,absent_from_benchmark,88,Arena,arena_rating,2026-12-10,Claude Opus 4.6 (High),claude-opus-4.6,high,1503.0,,,,unknown,unknown,unknown,higher
+LiveBench 2.0,score,absent_from_benchmark,11,Arena,arena_rating,2026-11-23,Claude Opus 4.7 (High),claude-opus-4.7,high,1501.0,,,,unknown,unknown,unknown,higher
+LiveBench 2.0,score,absent_from_benchmark,91,Arena,arena_rating,2026-12-10,Claude Opus 4.7 (High),claude-opus-4.7,high,1501.0,,,,unknown,unknown,unknown,higher
+LiveBench 2.0,score,absent_from_benchmark,3,Arena,arena_rating,2026-11-23,Gemini 4 Argon (High),gemini-4-argon,high,1520.0,,,,unknown,unknown,unknown,higher
+LiveBench 2.0,score,absent_from_benchmark,83,Arena,arena_rating,2026-12-10,Gemini 4 Argon (High),gemini-4-argon,high,1520.0,,,,unknown,unknown,unknown,higher
+LiveBench 2.0,score,absent_from_arena,55,LiveBench 2.0,score,2026-11-23,GPT-6 Astra,gpt-6-astra,unknown,84.3,,,,unknown,unknown,unknown,higher
+LiveBench 2.0,score,absent_from_arena,135,LiveBench 2.0,score,2026-12-10,GPT-6 Astra,gpt-6-astra,unknown,84.3,,,,unknown,unknown,unknown,higher
+LiveBench 2.0,score,absent_from_arena,59,LiveBench 2.0,score,2026-11-23,GPT-6.1 Sol,gpt-6.1-sol,unknown,81.2,,,,unknown,unknown,unknown,higher
+LiveBench 2.0,score,absent_from_arena,139,LiveBench 2.0,score,2026-12-10,GPT-6.1 Sol,gpt-6.1-sol,unknown,81.2,,,,unknown,unknown,unknown,higher
+LiveBench 2.0,score,absent_from_arena,61,LiveBench 2.0,score,2026-11-23,GPT-6.1 Terra,gpt-6.1-terra,unknown,78.6,,,,unknown,unknown,unknown,higher
+LiveBench 2.0,score,absent_from_arena,141,LiveBench 2.0,score,2026-12-10,GPT-6.1 Terra,gpt-6.1-terra,unknown,78.6,,,,unknown,unknown,unknown,higher
+LiveBench 2.0,score,absent_from_arena,54,LiveBench 2.0,score,2026-11-23,GPT-6.2 Astra,gpt-6.2-astra,unknown,84.9,,,,unknown,unknown,unknown,higher
+LiveBench 2.0,score,absent_from_arena,134,LiveBench 2.0,score,2026-12-10,GPT-6.2 Astra,gpt-6.2-astra,unknown,84.9,,,,unknown,unknown,unknown,higher
+LiveBench 2.0,score,absent_from_arena,60,LiveBench 2.0,score,2026-11-23,GPT-6.2 Sol,gpt-6.2-sol,unknown,80.3,,,,unknown,unknown,unknown,higher
+LiveBench 2.0,score,absent_from_arena,140,LiveBench 2.0,score,2026-12-10,GPT-6.2 Sol,gpt-6.2-sol,unknown,80.3,,,,unknown,unknown,unknown,higher
+LiveBench 2.0,score,absent_from_benchmark,5,Arena,arena_rating,2026-11-23,Muse Wonder (Max),muse-wonder,max,1512.0,,,,unknown,unknown,unknown,higher
+LiveBench 2.0,score,absent_from_benchmark,85,Arena,arena_rating,2026-12-10,Muse Wonder (Max),muse-wonder,max,1512.0,,,,unknown,unknown,unknown,higher
+SWE Bench,resolved,absent_from_arena,62,SWE Bench,resolved,2026-11-23,Claude 4.5 Opus (high),claude-4.5-opus,high,76.8,,,,unknown,unknown,unknown,higher
+SWE Bench,resolved,absent_from_arena,66,SWE Bench,resolved,2026-11-23,Claude 4.5 Opus (medium),claude-4.5-opus,medium,74.4,,,,unknown,unknown,unknown,higher
+SWE Bench,resolved,absent_from_arena,142,SWE Bench,resolved,2026-12-10,Claude 4.5 Opus (high),claude-4.5-opus,high,76.8,,,,unknown,unknown,unknown,higher
+SWE Bench,resolved,absent_from_arena,146,SWE Bench,resolved,2026-12-10,Claude 4.5 Opus (medium),claude-4.5-opus,medium,74.4,,,,unknown,unknown,unknown,higher
+SWE Bench,resolved,absent_from_arena,65,SWE Bench,resolved,2026-11-23,Claude 4.6 Opus,claude-4.6-opus,unknown,75.6,,,,unknown,unknown,unknown,higher
+SWE Bench,resolved,absent_from_arena,145,SWE Bench,resolved,2026-12-10,Claude 4.6 Opus,claude-4.6-opus,unknown,75.6,,,,unknown,unknown,unknown,higher
+SWE Bench,resolved,absent_from_benchmark,7,Arena,arena_rating,2026-11-23,Claude Fable 5 (High),claude-fable-5,high,1504.0,,,,unknown,unknown,unknown,higher
+SWE Bench,resolved,absent_from_benchmark,87,Arena,arena_rating,2026-12-10,Claude Fable 5 (High),claude-fable-5,high,1504.0,,,,unknown,unknown,unknown,higher
+SWE Bench,resolved,absent_from_benchmark,10,Arena,arena_rating,2026-11-23,Claude Fable 5.1 (Max),claude-fable-5.1,max,1502.0,,,,unknown,unknown,unknown,higher
+SWE Bench,resolved,absent_from_benchmark,90,Arena,arena_rating,2026-12-10,Claude Fable 5.1 (Max),claude-fable-5.1,max,1502.0,,,,unknown,unknown,unknown,higher
+SWE Bench,resolved,absent_from_benchmark,9,Arena,arena_rating,2026-11-23,Claude Fable 5.2 (Max),claude-fable-5.2,max,1502.0,,,,unknown,unknown,unknown,higher
+SWE Bench,resolved,absent_from_benchmark,89,Arena,arena_rating,2026-12-10,Claude Fable 5.2 (Max),claude-fable-5.2,max,1502.0,,,,unknown,unknown,unknown,higher
+SWE Bench,resolved,absent_from_benchmark,8,Arena,arena_rating,2026-11-23,Claude Opus 4.6 (High),claude-opus-4.6,high,1503.0,,,,unknown,unknown,unknown,higher
+SWE Bench,resolved,absent_from_benchmark,88,Arena,arena_rating,2026-12-10,Claude Opus 4.6 (High),claude-opus-4.6,high,1503.0,,,,unknown,unknown,unknown,higher
+SWE Bench,resolved,absent_from_benchmark,11,Arena,arena_rating,2026-11-23,Claude Opus 4.7 (High),claude-opus-4.7,high,1501.0,,,,unknown,unknown,unknown,higher
+SWE Bench,resolved,absent_from_benchmark,91,Arena,arena_rating,2026-12-10,Claude Opus 4.7 (High),claude-opus-4.7,high,1501.0,,,,unknown,unknown,unknown,higher
+SWE Bench,resolved,absent_from_benchmark,6,Arena,arena_rating,2026-11-23,Claude Opus 5.5 (High),claude-opus-5.5,high,1507.0,,,,unknown,unknown,unknown,higher
+SWE Bench,resolved,absent_from_benchmark,86,Arena,arena_rating,2026-12-10,Claude Opus 5.5 (High),claude-opus-5.5,high,1507.0,,,,unknown,unknown,unknown,higher
+SWE Bench,resolved,absent_from_arena,70,SWE Bench,resolved,2026-11-23,Claude Sonnet 4.5,claude-sonnet-4.5,high,71.4,,,,unknown,unknown,unknown,higher
+SWE Bench,resolved,absent_from_arena,150,SWE Bench,resolved,2026-12-10,Claude Sonnet 4.5,claude-sonnet-4.5,high,71.4,,,,unknown,unknown,unknown,higher
+SWE Bench,resolved,absent_from_arena,63,SWE Bench,resolved,2026-11-23,Gemini 3 Flash (high),gemini-3-flash,high,75.8,,,,unknown,unknown,unknown,higher
+SWE Bench,resolved,absent_from_arena,143,SWE Bench,resolved,2026-12-10,Gemini 3 Flash (high),gemini-3-flash,high,75.8,,,,unknown,unknown,unknown,higher
+SWE Bench,resolved,absent_from_arena,67,SWE Bench,resolved,2026-11-23,Gemini 3 Pro Preview,gemini-3-pro-preview,unknown,74.2,,,,unknown,unknown,unknown,higher
+SWE Bench,resolved,absent_from_arena,147,SWE Bench,resolved,2026-12-10,Gemini 3 Pro Preview,gemini-3-pro-preview,unknown,74.2,,,,unknown,unknown,unknown,higher
+SWE Bench,resolved,absent_from_benchmark,3,Arena,arena_rating,2026-11-23,Gemini 4 Argon (High),gemini-4-argon,high,1520.0,,,,unknown,unknown,unknown,higher
+SWE Bench,resolved,absent_from_benchmark,83,Arena,arena_rating,2026-12-10,Gemini 4 Argon (High),gemini-4-argon,high,1520.0,,,,unknown,unknown,unknown,higher
+SWE Bench,resolved,absent_from_benchmark,2,Arena,arena_rating,2026-11-23,Gemini 4 Carbon (High),gemini-4-carbon,high,1527.0,,,,unknown,unknown,unknown,higher
+SWE Bench,resolved,absent_from_benchmark,82,Arena,arena_rating,2026-12-10,Gemini 4 Carbon (High),gemini-4-carbon,high,1527.0,,,,unknown,unknown,unknown,higher
+SWE Bench,resolved,absent_from_benchmark,4,Arena,arena_rating,2026-11-23,Gemini 4 Neon (High),gemini-4-neon,high,1512.0,,,,unknown,unknown,unknown,higher
+SWE Bench,resolved,absent_from_benchmark,84,Arena,arena_rating,2026-12-10,Gemini 4 Neon (High),gemini-4-neon,high,1512.0,,,,unknown,unknown,unknown,higher
+SWE Bench,resolved,absent_from_arena,68,SWE Bench,resolved,2026-11-23,GLM 5 (high),glm-5,high,72.8,,,,unknown,unknown,unknown,higher
+SWE Bench,resolved,absent_from_arena,148,SWE Bench,resolved,2026-12-10,GLM 5 (high),glm-5,high,72.8,,,,unknown,unknown,unknown,higher
+SWE Bench,resolved,absent_from_arena,69,SWE Bench,resolved,2026-11-23,GPT 5.2 (high),gpt-5.2,high,72.8,,,,unknown,unknown,unknown,higher
+SWE Bench,resolved,absent_from_arena,149,SWE Bench,resolved,2026-12-10,GPT 5.2 (high),gpt-5.2,high,72.8,,,,unknown,unknown,unknown,higher
+SWE Bench,resolved,absent_from_arena,71,SWE Bench,resolved,2026-11-23,Kimi K2.5,kimi-k2.5,high,70.8,,,,unknown,unknown,unknown,higher
+SWE Bench,resolved,absent_from_arena,151,SWE Bench,resolved,2026-12-10,Kimi K2.5,kimi-k2.5,high,70.8,,,,unknown,unknown,unknown,higher
+SWE Bench,resolved,absent_from_arena,64,SWE Bench,resolved,2026-11-23,MiniMax M2.5 (high),minimax-m2.5,high,75.8,,,,unknown,unknown,unknown,higher
+SWE Bench,resolved,absent_from_arena,144,SWE Bench,resolved,2026-12-10,MiniMax M2.5 (high),minimax-m2.5,high,75.8,,,,unknown,unknown,unknown,higher
+SWE Bench,resolved,absent_from_benchmark,5,Arena,arena_rating,2026-11-23,Muse Wonder (Max),muse-wonder,max,1512.0,,,,unknown,unknown,unknown,higher
+SWE Bench,resolved,absent_from_benchmark,85,Arena,arena_rating,2026-12-10,Muse Wonder (Max),muse-wonder,max,1512.0,,,,unknown,unknown,unknown,higher
+SimpleQA Verified,score,absent_from_benchmark,7,Arena,arena_rating,2026-11-23,Claude Fable 5 (High),claude-fable-5,high,1504.0,,,,unknown,unknown,unknown,higher
+SimpleQA Verified,score,absent_from_benchmark,87,Arena,arena_rating,2026-12-10,Claude Fable 5 (High),claude-fable-5,high,1504.0,,,,unknown,unknown,unknown,higher
+SimpleQA Verified,score,absent_from_benchmark,10,Arena,arena_rating,2026-11-23,Claude Fable 5.1 (Max),claude-fable-5.1,max,1502.0,,,,unknown,unknown,unknown,higher
+SimpleQA Verified,score,absent_from_benchmark,90,Arena,arena_rating,2026-12-10,Claude Fable 5.1 (Max),claude-fable-5.1,max,1502.0,,,,unknown,unknown,unknown,higher
+SimpleQA Verified,score,absent_from_benchmark,9,Arena,arena_rating,2026-11-23,Claude Fable 5.2 (Max),claude-fable-5.2,max,1502.0,,,,unknown,unknown,unknown,higher
+SimpleQA Verified,score,absent_from_benchmark,89,Arena,arena_rating,2026-12-10,Claude Fable 5.2 (Max),claude-fable-5.2,max,1502.0,,,,unknown,unknown,unknown,higher
+SimpleQA Verified,score,absent_from_benchmark,8,Arena,arena_rating,2026-11-23,Claude Opus 4.6 (High),claude-opus-4.6,high,1503.0,,,,unknown,unknown,unknown,higher
+SimpleQA Verified,score,absent_from_benchmark,88,Arena,arena_rating,2026-12-10,Claude Opus 4.6 (High),claude-opus-4.6,high,1503.0,,,,unknown,unknown,unknown,higher
+SimpleQA Verified,score,absent_from_benchmark,11,Arena,arena_rating,2026-11-23,Claude Opus 4.7 (High),claude-opus-4.7,high,1501.0,,,,unknown,unknown,unknown,higher
+SimpleQA Verified,score,absent_from_benchmark,91,Arena,arena_rating,2026-12-10,Claude Opus 4.7 (High),claude-opus-4.7,high,1501.0,,,,unknown,unknown,unknown,higher
+SimpleQA Verified,score,absent_from_arena,20,SimpleQA Verified,score,2026-11-23,Claude Opus 5,claude-opus-5,unknown,63.3,,,,unknown,unknown,unknown,higher
+SimpleQA Verified,score,absent_from_arena,100,SimpleQA Verified,score,2026-12-10,Claude Opus 5,claude-opus-5,unknown,63.3,,,,unknown,unknown,unknown,higher
+SimpleQA Verified,score,absent_from_benchmark,6,Arena,arena_rating,2026-11-23,Claude Opus 5.5 (High),claude-opus-5.5,high,1507.0,,,,unknown,unknown,unknown,higher
+SimpleQA Verified,score,absent_from_benchmark,86,Arena,arena_rating,2026-12-10,Claude Opus 5.5 (High),claude-opus-5.5,high,1507.0,,,,unknown,unknown,unknown,higher
+SimpleQA Verified,score,absent_from_arena,17,SimpleQA Verified,score,2026-11-23,Gemini 3 Pro Preview,gemini-3-pro-preview,unknown,72.1,,,,unknown,unknown,unknown,higher
+SimpleQA Verified,score,absent_from_arena,97,SimpleQA Verified,score,2026-12-10,Gemini 3 Pro Preview,gemini-3-pro-preview,unknown,72.1,,,,unknown,unknown,unknown,higher
+SimpleQA Verified,score,absent_from_arena,12,SimpleQA Verified,score,2026-11-23,Gemini 3.1 Pro Preview,gemini-3.1-pro-preview,unknown,77.5,,,,unknown,unknown,unknown,higher
+SimpleQA Verified,score,absent_from_arena,92,SimpleQA Verified,score,2026-12-10,Gemini 3.1 Pro Preview,gemini-3.1-pro-preview,unknown,77.5,,,,unknown,unknown,unknown,higher
+SimpleQA Verified,score,absent_from_arena,15,SimpleQA Verified,score,2026-11-23,Gemini 3.8 Flash,gemini-3.8-flash,unknown,74.6,,,,unknown,unknown,unknown,higher
+SimpleQA Verified,score,absent_from_arena,95,SimpleQA Verified,score,2026-12-10,Gemini 3.8 Flash,gemini-3.8-flash,unknown,74.6,,,,unknown,unknown,unknown,higher
+SimpleQA Verified,score,absent_from_benchmark,2,Arena,arena_rating,2026-11-23,Gemini 4 Carbon (High),gemini-4-carbon,high,1527.0,,,,unknown,unknown,unknown,higher
+SimpleQA Verified,score,absent_from_benchmark,82,Arena,arena_rating,2026-12-10,Gemini 4 Carbon (High),gemini-4-carbon,high,1527.0,,,,unknown,unknown,unknown,higher
+SimpleQA Verified,score,absent_from_benchmark,4,Arena,arena_rating,2026-11-23,Gemini 4 Neon (High),gemini-4-neon,high,1512.0,,,,unknown,unknown,unknown,higher
+SimpleQA Verified,score,absent_from_benchmark,84,Arena,arena_rating,2026-12-10,Gemini 4 Neon (High),gemini-4-neon,high,1512.0,,,,unknown,unknown,unknown,higher
+SimpleQA Verified,score,absent_from_arena,18,SimpleQA Verified,score,2026-11-23,GPT-5.6 Sol,gpt-5.6-sol,unknown,69.2,,,,unknown,unknown,unknown,higher
+SimpleQA Verified,score,absent_from_arena,98,SimpleQA Verified,score,2026-12-10,GPT-5.6 Sol,gpt-5.6-sol,unknown,69.2,,,,unknown,unknown,unknown,higher
+SimpleQA Verified,score,absent_from_arena,13,SimpleQA Verified,score,2026-11-23,GPT-6 Astra,gpt-6-astra,unknown,75.8,,,,unknown,unknown,unknown,higher
+SimpleQA Verified,score,absent_from_arena,93,SimpleQA Verified,score,2026-12-10,GPT-6 Astra,gpt-6-astra,unknown,75.8,,,,unknown,unknown,unknown,higher
+SimpleQA Verified,score,absent_from_arena,19,SimpleQA Verified,score,2026-11-23,GPT-6 Sol,gpt-6-sol,unknown,64.4,,,,unknown,unknown,unknown,higher
+SimpleQA Verified,score,absent_from_arena,99,SimpleQA Verified,score,2026-12-10,GPT-6 Sol,gpt-6-sol,unknown,64.4,,,,unknown,unknown,unknown,higher
+SimpleQA Verified,score,absent_from_arena,16,SimpleQA Verified,score,2026-11-23,GPT-6.1 Sol,gpt-6.1-sol,unknown,73.8,,,,unknown,unknown,unknown,higher
+SimpleQA Verified,score,absent_from_arena,96,SimpleQA Verified,score,2026-12-10,GPT-6.1 Sol,gpt-6.1-sol,unknown,73.8,,,,unknown,unknown,unknown,higher
+SimpleQA Verified,score,absent_from_arena,21,SimpleQA Verified,score,2026-11-23,Grok 4.7,grok-4.7,unknown,59.4,,,,unknown,unknown,unknown,higher
+SimpleQA Verified,score,absent_from_arena,101,SimpleQA Verified,score,2026-12-10,Grok 4.7,grok-4.7,unknown,59.4,,,,unknown,unknown,unknown,higher
+SimpleQA Verified,score,absent_from_benchmark,5,Arena,arena_rating,2026-11-23,Muse Wonder (Max),muse-wonder,max,1512.0,,,,unknown,unknown,unknown,higher
+SimpleQA Verified,score,absent_from_benchmark,85,Arena,arena_rating,2026-12-10,Muse Wonder (Max),muse-wonder,max,1512.0,,,,unknown,unknown,unknown,higher
+Vals AI,accuracy,absent_from_benchmark,7,Arena,arena_rating,2026-11-23,Claude Fable 5 (High),claude-fable-5,high,1504.0,,,,unknown,unknown,unknown,higher
+Vals AI,accuracy,absent_from_benchmark,87,Arena,arena_rating,2026-12-10,Claude Fable 5 (High),claude-fable-5,high,1504.0,,,,unknown,unknown,unknown,higher
+Vals AI,accuracy,absent_from_benchmark,10,Arena,arena_rating,2026-11-23,Claude Fable 5.1 (Max),claude-fable-5.1,max,1502.0,,,,unknown,unknown,unknown,higher
+Vals AI,accuracy,absent_from_benchmark,90,Arena,arena_rating,2026-12-10,Claude Fable 5.1 (Max),claude-fable-5.1,max,1502.0,,,,unknown,unknown,unknown,higher
+Vals AI,accuracy,absent_from_benchmark,8,Arena,arena_rating,2026-11-23,Claude Opus 4.6 (High),claude-opus-4.6,high,1503.0,,,,unknown,unknown,unknown,higher
+Vals AI,accuracy,absent_from_benchmark,88,Arena,arena_rating,2026-12-10,Claude Opus 4.6 (High),claude-opus-4.6,high,1503.0,,,,unknown,unknown,unknown,higher
+Vals AI,accuracy,absent_from_benchmark,11,Arena,arena_rating,2026-11-23,Claude Opus 4.7 (High),claude-opus-4.7,high,1501.0,,,,unknown,unknown,unknown,higher
+Vals AI,accuracy,absent_from_benchmark,91,Arena,arena_rating,2026-12-10,Claude Opus 4.7 (High),claude-opus-4.7,high,1501.0,,,,unknown,unknown,unknown,higher
+Vals AI,accuracy,absent_from_arena,44,Vals AI,accuracy,2026-11-23,Claude Sonnet 5.5,claude-sonnet-5.5,unknown,70.85,,,,unknown,unknown,unknown,higher
+Vals AI,accuracy,absent_from_arena,123,Vals AI,accuracy,2026-12-10,Claude Sonnet 5.5,claude-sonnet-5.5,unknown,69.45,,,,unknown,unknown,unknown,higher
+Vals AI,accuracy,absent_from_arena,48,Vals AI,accuracy,2026-11-23,Gemini 4 Hydrogen,gemini-4-hydrogen,unknown,68.49,,,,unknown,unknown,unknown,higher
+Vals AI,accuracy,absent_from_arena,128,Vals AI,accuracy,2026-12-10,Gemini 4 Hydrogen,gemini-4-hydrogen,unknown,67.07,,,,unknown,unknown,unknown,higher
+Vals AI,accuracy,absent_from_arena,49,Vals AI,accuracy,2026-11-23,GPT-6.2 Astra,gpt-6.2-astra,unknown,67.66,,,,unknown,unknown,unknown,higher
+Vals AI,accuracy,absent_from_arena,129,Vals AI,accuracy,2026-12-10,GPT-6.2 Astra,gpt-6.2-astra,unknown,66.36,,,,unknown,unknown,unknown,higher
+Vals AI,accuracy,absent_from_arena,51,Vals AI,accuracy,2026-11-23,GPT-6.2 Sol,gpt-6.2-sol,unknown,66.06,,,,unknown,unknown,unknown,higher
+Vals AI,accuracy,absent_from_arena,130,Vals AI,accuracy,2026-12-10,GPT-6.2 Sol,gpt-6.2-sol,unknown,65.07,,,,unknown,unknown,unknown,higher
+Vals AI,accuracy,absent_from_benchmark,5,Arena,arena_rating,2026-11-23,Muse Wonder (Max),muse-wonder,max,1512.0,,,,unknown,unknown,unknown,higher
+Vals AI,accuracy,absent_from_benchmark,85,Arena,arena_rating,2026-12-10,Muse Wonder (Max),muse-wonder,max,1512.0,,,,unknown,unknown,unknown,higher
+Vals AI,accuracy,absent_from_arena,50,Vals AI,accuracy,2026-11-23,Wonder Full,wonder-full,unknown,66.79,,,,unknown,unknown,unknown,higher
+Vals AI,accuracy,absent_from_arena,131,Vals AI,accuracy,2026-12-10,Wonder Full,wonder-full,unknown,64.67,,,,unknown,unknown,unknown,higher

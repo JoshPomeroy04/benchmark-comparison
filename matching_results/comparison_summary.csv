@@ -1,0 +1,8 @@
+benchmark_source,benchmark_metric,benchmark_verified_models,arena_verified_models,shared_verified_models,matched_models,multiple_benchmark_models,review_rows,status,spearman_rho,p_value,correlation_status
+ARC-AGI-3 (Standard),RHAE,10,10,3,3,3,28,insufficient_models,,,insufficient_models
+GPQA Diamond,accuracy,16,10,4,0,0,40,insufficient_models,,,insufficient_models
+Humanity’s Last Exam Diamond,accuracy,14,10,6,4,4,24,ok,-0.39999999999999997,0.6,ok
+LiveBench 2.0,score,10,10,5,4,3,24,ok,-0.39999999999999997,0.6,ok
+SWE Bench,resolved,9,10,0,0,0,40,insufficient_models,,,insufficient_models
+SimpleQA Verified,score,10,10,1,1,1,36,insufficient_models,,,insufficient_models
+Vals AI,accuracy,10,10,5,5,5,20,ok,-0.49999999999999994,0.3910022189557703,ok

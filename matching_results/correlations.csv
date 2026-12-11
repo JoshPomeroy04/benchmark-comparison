@@ -1,0 +1,15 @@
+benchmark_source,benchmark_metric,subset,matched_models,spearman_rho,p_value,status
+ARC-AGI-3 (Standard),RHAE,pairwise,3,,,insufficient_models
+ARC-AGI-3 (Standard),RHAE,multiple_benchmarks,3,,,insufficient_models
+GPQA Diamond,accuracy,pairwise,0,,,insufficient_models
+GPQA Diamond,accuracy,multiple_benchmarks,0,,,insufficient_models
+Humanity’s Last Exam Diamond,accuracy,pairwise,4,-0.39999999999999997,0.6,ok
+Humanity’s Last Exam Diamond,accuracy,multiple_benchmarks,4,-0.39999999999999997,0.6,ok
+LiveBench 2.0,score,pairwise,4,-0.39999999999999997,0.6,ok
+LiveBench 2.0,score,multiple_benchmarks,3,,,insufficient_models
+SWE Bench,resolved,pairwise,0,,,insufficient_models
+SWE Bench,resolved,multiple_benchmarks,0,,,insufficient_models
+SimpleQA Verified,score,pairwise,1,,,insufficient_models
+SimpleQA Verified,score,multiple_benchmarks,1,,,insufficient_models
+Vals AI,accuracy,pairwise,5,-0.49999999999999994,0.3910022189557703,ok
+Vals AI,accuracy,multiple_benchmarks,5,-0.49999999999999994,0.3910022189557703,ok

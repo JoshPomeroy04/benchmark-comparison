@@ -1,0 +1,161 @@
+source,metric,snapshot_date,raw_model_name,model_id,effort,score
+Arena,arena_rating,2026-11-23,Gemini 4 Carbon (High),gemini-4-carbon,high,1527
+Arena,arena_rating,2026-11-23,Gemini 4 Argon (High),gemini-4-argon,high,1520
+Arena,arena_rating,2026-11-23,Gemini 4 Neon (High),gemini-4-neon,high,1512
+Arena,arena_rating,2026-11-23,Muse Wonder (Max),muse-wonder,max,1512
+Arena,arena_rating,2026-11-23,Claude Opus 5.5 (High),claude-opus-5.5,high,1507
+Arena,arena_rating,2026-11-23,Claude Fable 5 (High),claude-fable-5,high,1504
+Arena,arena_rating,2026-11-23,Claude Opus 4.6 (High),claude-opus-4.6,high,1503
+Arena,arena_rating,2026-11-23,Claude Fable 5.2 (Max),claude-fable-5.2,max,1502
+Arena,arena_rating,2026-11-23,Claude Fable 5.1 (Max),claude-fable-5.1,max,1502
+Arena,arena_rating,2026-11-23,Claude Opus 4.7 (High),claude-opus-4.7,high,1501
+SimpleQA Verified,score,2026-11-23,Gemini 3.1 Pro Preview,gemini-3.1-pro-preview,unknown,77.5
+SimpleQA Verified,score,2026-11-23,GPT-6 Astra,gpt-6-astra,unknown,75.8
+SimpleQA Verified,score,2026-11-23,Gemini 4 Argon,gemini-4-argon,unknown,75.6
+SimpleQA Verified,score,2026-11-23,Gemini 3.8 Flash,gemini-3.8-flash,unknown,74.6
+SimpleQA Verified,score,2026-11-23,GPT-6.1 Sol,gpt-6.1-sol,unknown,73.8
+SimpleQA Verified,score,2026-11-23,Gemini 3 Pro Preview,gemini-3-pro-preview,unknown,72.1
+SimpleQA Verified,score,2026-11-23,GPT-5.6 Sol,gpt-5.6-sol,unknown,69.2
+SimpleQA Verified,score,2026-11-23,GPT-6 Sol,gpt-6-sol,unknown,64.4
+SimpleQA Verified,score,2026-11-23,Claude Opus 5,claude-opus-5,unknown,63.3
+SimpleQA Verified,score,2026-11-23,Grok 4.7,grok-4.7,unknown,59.4
+GPQA Diamond,accuracy,2026-11-23,Google: Gemini 4 Argon,gemini-4-argon,unknown,96.5
+GPQA Diamond,accuracy,2026-11-23,Google: Gemini 3.8 Flash,gemini-3.8-flash,unknown,95.6
+GPQA Diamond,accuracy,2026-11-23,OpenAI: GPT-6 Astra Pro,gpt-6-astra-pro,unknown,95.5
+GPQA Diamond,accuracy,2026-11-23,Anthropic: Claude Fable 5.2,claude-fable-5.2,unknown,94.9
+GPQA Diamond,accuracy,2026-11-23,Google: Gemini 3.1 Pro Preview,gemini-3.1-pro-preview,unknown,94.5
+GPQA Diamond,accuracy,2026-11-23,OpenAI: GPT-6 Astra,gpt-6-astra,unknown,94.4
+GPQA Diamond,accuracy,2026-11-23,OpenAI: GPT-6.1 Sol,gpt-6.1-sol,unknown,94.4
+GPQA Diamond,accuracy,2026-11-23,OpenAI: GPT-5.6 Sol Pro,gpt-5.6-sol-pro,unknown,94.1
+GPQA Diamond,accuracy,2026-11-23,OpenAI: GPT-5.5,gpt-5.5,unknown,93.9
+GPQA Diamond,accuracy,2026-11-23,Google: Gemini 3.7 Flash,gemini-3.7-flash,unknown,93.9
+ARC-AGI-3 (Standard),RHAE,2026-11-23,Claude Fable 5.2  ,claude-fable-5.2,unknown,81.2
+ARC-AGI-3 (Standard),RHAE,2026-11-23,Tufa Labs,tufa-labs,unknown,72.6
+ARC-AGI-3 (Standard),RHAE,2026-11-23,GPT-6.2 Astra,gpt-6.2-astra,unknown,70.3
+ARC-AGI-3 (Standard),RHAE,2026-11-23,Gemini 4 Carbon  ,gemini-4-carbon,unknown,65.1
+ARC-AGI-3 (Standard),RHAE,2026-11-23,GPT-6 Astra,gpt-6-astra,unknown,62.7
+ARC-AGI-3 (Standard),RHAE,2026-11-23,GPT-6.2 Sol,gpt-6.2-sol,unknown,54.9
+ARC-AGI-3 (Standard),RHAE,2026-11-23,GPT-6.1 Sol,gpt-6.1-sol,unknown,52.7
+ARC-AGI-3 (Standard),RHAE,2026-11-23,Gemini 4 Argon,gemini-4-argon,unknown,49.8
+ARC-AGI-3 (Standard),RHAE,2026-11-23,Claude Opus 5,claude-opus-5 ,unknown,30.2
+ARC-AGI-3 (Standard),RHAE,2026-11-23,Claude Sonnet 5.5  ,claude-sonnet-5.5,unknown,24.3
+Vals AI,accuracy,2026-11-23,Claude Fable 5.2,claude-fable-5.2,unknown,71.31
+Vals AI,accuracy,2026-11-23,Gemini 4 Neon,gemini-4-neon,unknown,70.87
+Vals AI,accuracy,2026-11-23,Claude Sonnet 5.5,claude-sonnet-5.5,unknown,70.85
+Vals AI,accuracy,2026-11-23,Gemini 4 Carbon,gemini-4-carbon,unknown,70.45
+Vals AI,accuracy,2026-11-23,Claude Opus 5.5,claude-opus-5.5,unknown,70.14
+Vals AI,accuracy,2026-11-23,Gemini 4 Argon,gemini-4-argon,unknown,69.39
+Vals AI,accuracy,2026-11-23,Gemini 4 Hydrogen  ,gemini-4-hydrogen,unknown,68.49
+Vals AI,accuracy,2026-11-23,GPT-6.2 Astra,gpt-6.2-astra,unknown,67.66
+Vals AI,accuracy,2026-11-23,Wonder Full,wonder-full,unknown,66.79
+Vals AI,accuracy,2026-11-23,GPT-6.2 Sol,gpt-6.2-sol,unknown,66.06
+LiveBench 2.0,score,2026-11-23,Gemini 4 Neon,gemini-4-neon,unknown,87.4
+LiveBench 2.0,score,2026-11-23,Claude Fable 5.2 (xhigh),claude-fable-5.2,xhigh,84.9
+LiveBench 2.0,score,2026-11-23,GPT-6.2 Astra,gpt-6.2-astra,unknown,84.9
+LiveBench 2.0,score,2026-11-23,GPT-6 Astra,gpt-6-astra,unknown,84.3
+LiveBench 2.0,score,2026-11-23,Claude Fable 5.1,claude-fable-5.1,unknown,84
+LiveBench 2.0,score,2026-11-23,Claude Opus 5.5,claude-opus-5.5,unknown,83.4
+LiveBench 2.0,score,2026-11-23,Gemini 4 Carbon,gemini-4-carbon,unknown,83.3
+LiveBench 2.0,score,2026-11-23,GPT-6.1 Sol,gpt-6.1-sol,unknown,81.2
+LiveBench 2.0,score,2026-11-23,GPT-6.2 Sol,gpt-6.2-sol,unknown,80.3
+LiveBench 2.0,score,2026-11-23,GPT-6.1 Terra,gpt-6.1-terra,unknown,78.6
+SWE Bench,resolved,2026-11-23,Claude 4.5 Opus (high),claude-4.5-opus,high,76.8
+SWE Bench,resolved,2026-11-23,Gemini 3 Flash (high),gemini-3-flash,high,75.8
+SWE Bench,resolved,2026-11-23,MiniMax M2.5 (high),minimax-m2.5,high,75.8
+SWE Bench,resolved,2026-11-23,Claude 4.6 Opus,claude-4.6-opus,unknown,75.6
+SWE Bench,resolved,2026-11-23,Claude 4.5 Opus (medium),claude-4.5-opus,medium,74.4
+SWE Bench,resolved,2026-11-23,Gemini 3 Pro Preview,gemini-3-pro-preview,unknown,74.2
+SWE Bench,resolved,2026-11-23,GLM 5 (high),glm-5,high,72.8
+SWE Bench,resolved,2026-11-23,GPT 5.2 (high),gpt-5.2,high,72.8
+SWE Bench,resolved,2026-11-23,Claude Sonnet 4.5,claude-sonnet-4.5,high,71.4
+SWE Bench,resolved,2026-11-23,Kimi K2.5,kimi-k2.5,high,70.8
+Humanity’s Last Exam Diamond,accuracy,2026-11-23,Claude Fable 5.2,claude-fable-5.2,unknown,74.3
+Humanity’s Last Exam Diamond,accuracy,2026-11-23,GPT-6.2 Astra,gpt-6.2-astra,unknown,66.6
+Humanity’s Last Exam Diamond,accuracy,2026-11-23,Gemini 4 Neon,gemini-4-neon,unknown,65.2
+Humanity’s Last Exam Diamond,accuracy,2026-11-23,Gemini 4 Carbon,gemini-4-carbon,unknown,63.6
+Humanity’s Last Exam Diamond,accuracy,2026-11-23,GPT-6.2 Sol,gpt-6.2-sol,unknown,58.3
+Humanity’s Last Exam Diamond,accuracy,2026-11-23,Claude Opus 5.5,claude-opus-5.5,unknown,54.6
+Humanity’s Last Exam Diamond,accuracy,2026-11-23,Muse Wonder,muse-wonder,unknown,34.7
+Humanity’s Last Exam Diamond,accuracy,2026-11-23,Claude Sonnet 5.5,claude-sonnet-5.5,unknown,33.1
+Humanity’s Last Exam Diamond,accuracy,2026-11-23,Kimi K3.1 Pro,kimi-k3.1-pro,unknown,29.5
+Humanity’s Last Exam Diamond,accuracy,2026-11-23,Grok 4.7,grok-4.7,unknown,22.8
+Arena,arena_rating,2026-12-10,Gemini 4 Carbon (High),gemini-4-carbon,high,1527
+Arena,arena_rating,2026-12-10,Gemini 4 Argon (High),gemini-4-argon,high,1520
+Arena,arena_rating,2026-12-10,Gemini 4 Neon (High),gemini-4-neon,high,1512
+Arena,arena_rating,2026-12-10,Muse Wonder (Max),muse-wonder,max,1512
+Arena,arena_rating,2026-12-10,Claude Opus 5.5 (High),claude-opus-5.5,high,1507
+Arena,arena_rating,2026-12-10,Claude Fable 5 (High),claude-fable-5,high,1504
+Arena,arena_rating,2026-12-10,Claude Opus 4.6 (High),claude-opus-4.6,high,1503
+Arena,arena_rating,2026-12-10,Claude Fable 5.2 (Max),claude-fable-5.2,max,1502
+Arena,arena_rating,2026-12-10,Claude Fable 5.1 (Max),claude-fable-5.1,max,1502
+Arena,arena_rating,2026-12-10,Claude Opus 4.7 (High),claude-opus-4.7,high,1501
+SimpleQA Verified,score,2026-12-10,Gemini 3.1 Pro Preview,gemini-3.1-pro-preview,unknown,77.5
+SimpleQA Verified,score,2026-12-10,GPT-6 Astra,gpt-6-astra,unknown,75.8
+SimpleQA Verified,score,2026-12-10,Gemini 4 Argon,gemini-4-argon,unknown,75.6
+SimpleQA Verified,score,2026-12-10,Gemini 3.8 Flash,gemini-3.8-flash,unknown,74.6
+SimpleQA Verified,score,2026-12-10,GPT-6.1 Sol,gpt-6.1-sol,unknown,73.8
+SimpleQA Verified,score,2026-12-10,Gemini 3 Pro Preview,gemini-3-pro-preview,unknown,72.1
+SimpleQA Verified,score,2026-12-10,GPT-5.6 Sol,gpt-5.6-sol,unknown,69.2
+SimpleQA Verified,score,2026-12-10,GPT-6 Sol,gpt-6-sol,unknown,64.4
+SimpleQA Verified,score,2026-12-10,Claude Opus 5,claude-opus-5,unknown,63.3
+SimpleQA Verified,score,2026-12-10,Grok 4.7,grok-4.7,unknown,59.4
+GPQA Diamond,accuracy,2026-12-10,GPT-6.2 Astra (max),gpt-6.2-astra,max,96.8
+GPQA Diamond,accuracy,2026-12-10,Gemini 4 Hydrogen (xhigh),gemini-4-hydrogen,xhigh,96.8
+GPQA Diamond,accuracy,2026-12-10,Gemini 4 Carbon (high),gemini-4-carbon,high,96.5
+GPQA Diamond,accuracy,2026-12-10,Gemini 4 Argon (high),gemini-4-argon,high,96.4
+GPQA Diamond,accuracy,2026-12-10,Gemini 4 Neon (xhigh),gemini-4-neon,xhigh,96.3
+GPQA Diamond,accuracy,2026-12-10,GPT-6.2 Sol (max),gpt-6.2-sol,max,96.2
+GPQA Diamond,accuracy,2026-12-10,"Claude Fable 5.2 (with fallback, max)",claude-fable-5.2,max,96
+GPQA Diamond,accuracy,2026-12-10,GPT-6 Astra (max),gpt-6-astra,max,95.8
+GPQA Diamond,accuracy,2026-12-10,Claude Sonnet 5.5 (max),claude-sonnet-5.5,max,95.6
+GPQA Diamond,accuracy,2026-12-10,GPT-6.1 Sol (max),gpt-6.1-sol,max,95.4
+ARC-AGI-3 (Standard),RHAE,2026-12-10,Claude Fable 5.2  ,claude-fable-5.2,unknown,81.2
+ARC-AGI-3 (Standard),RHAE,2026-12-10,Tufa Labs,tufa-labs,unknown,72.6
+ARC-AGI-3 (Standard),RHAE,2026-12-10,GPT-6.2 Astra,gpt-6.2-astra,unknown,70.3
+ARC-AGI-3 (Standard),RHAE,2026-12-10,Gemini 4 Carbon  ,gemini-4-carbon,unknown,65.1
+ARC-AGI-3 (Standard),RHAE,2026-12-10,GPT-6 Astra,gpt-6-astra,unknown,62.7
+ARC-AGI-3 (Standard),RHAE,2026-12-10,GPT-6.2 Sol,gpt-6.2-sol,unknown,54.9
+ARC-AGI-3 (Standard),RHAE,2026-12-10,GPT-6.1 Sol,gpt-6.1-sol,unknown,52.7
+ARC-AGI-3 (Standard),RHAE,2026-12-10,Gemini 4 Argon,gemini-4-argon,unknown,49.8
+ARC-AGI-3 (Standard),RHAE,2026-12-10,Claude Opus 5,claude-opus-5 ,unknown,30.2
+ARC-AGI-3 (Standard),RHAE,2026-12-10,Claude Sonnet 5.5  ,claude-sonnet-5.5,unknown,24.3
+Vals AI,accuracy,2026-12-10,Claude Fable 5.2,claude-fable-5.2,unknown,70.06
+Vals AI,accuracy,2026-12-10,Claude Sonnet 5.5,claude-sonnet-5.5,unknown,69.45
+Vals AI,accuracy,2026-12-10,Gemini 4 Neon,gemini-4-neon,unknown,69.23
+Vals AI,accuracy,2026-12-10,Gemini 4 Carbon,gemini-4-carbon,unknown,68.83
+Vals AI,accuracy,2026-12-10,Claude Opus 5.5,claude-opus-5.5,unknown,68.7
+Vals AI,accuracy,2026-12-10,Gemini 4 Argon,gemini-4-argon,unknown,67.37
+Vals AI,accuracy,2026-12-10,Gemini 4 Hydrogen  ,gemini-4-hydrogen,unknown,67.07
+Vals AI,accuracy,2026-12-10,GPT-6.2 Astra,gpt-6.2-astra,unknown,66.36
+Vals AI,accuracy,2026-12-10,GPT-6.2 Sol,gpt-6.2-sol,unknown,65.07
+Vals AI,accuracy,2026-12-10,Wonder Full,wonder-full,unknown,64.67
+LiveBench 2.0,score,2026-12-10,Gemini 4 Neon,gemini-4-neon,unknown,87.4
+LiveBench 2.0,score,2026-12-10,Claude Fable 5.2 (xhigh),claude-fable-5.2,xhigh,84.9
+LiveBench 2.0,score,2026-12-10,GPT-6.2 Astra,gpt-6.2-astra,unknown,84.9
+LiveBench 2.0,score,2026-12-10,GPT-6 Astra,gpt-6-astra,unknown,84.3
+LiveBench 2.0,score,2026-12-10,Claude Fable 5.1,claude-fable-5.1,unknown,84
+LiveBench 2.0,score,2026-12-10,Claude Opus 5.5,claude-opus-5.5,unknown,83.4
+LiveBench 2.0,score,2026-12-10,Gemini 4 Carbon,gemini-4-carbon,unknown,83.3
+LiveBench 2.0,score,2026-12-10,GPT-6.1 Sol,gpt-6.1-sol,unknown,81.2
+LiveBench 2.0,score,2026-12-10,GPT-6.2 Sol,gpt-6.2-sol,unknown,80.3
+LiveBench 2.0,score,2026-12-10,GPT-6.1 Terra,gpt-6.1-terra,unknown,78.6
+SWE Bench,resolved,2026-12-10,Claude 4.5 Opus (high),claude-4.5-opus,high,76.8
+SWE Bench,resolved,2026-12-10,Gemini 3 Flash (high),gemini-3-flash,high,75.8
+SWE Bench,resolved,2026-12-10,MiniMax M2.5 (high),minimax-m2.5,high,75.8
+SWE Bench,resolved,2026-12-10,Claude 4.6 Opus,claude-4.6-opus,unknown,75.6
+SWE Bench,resolved,2026-12-10,Claude 4.5 Opus (medium),claude-4.5-opus,medium,74.4
+SWE Bench,resolved,2026-12-10,Gemini 3 Pro Preview,gemini-3-pro-preview,unknown,74.2
+SWE Bench,resolved,2026-12-10,GLM 5 (high),glm-5,high,72.8
+SWE Bench,resolved,2026-12-10,GPT 5.2 (high),gpt-5.2,high,72.8
+SWE Bench,resolved,2026-12-10,Claude Sonnet 4.5,claude-sonnet-4.5,high,71.4
+SWE Bench,resolved,2026-12-10,Kimi K2.5,kimi-k2.5,high,70.8
+Humanity’s Last Exam Diamond,accuracy,2026-12-10,Claude Fable 5.2,claude-fable-5.2,unknown,74.3
+Humanity’s Last Exam Diamond,accuracy,2026-12-10,GPT-6.2 Astra,gpt-6.2-astra,unknown,66.6
+Humanity’s Last Exam Diamond,accuracy,2026-12-10,Gemini 4 Neon,gemini-4-neon,unknown,65.2
+Humanity’s Last Exam Diamond,accuracy,2026-12-10,Gemini 4 Carbon,gemini-4-carbon,unknown,63.6
+Humanity’s Last Exam Diamond,accuracy,2026-12-10,GPT-6 Astra,gpt-6-astra,unknown,59.9
+Humanity’s Last Exam Diamond,accuracy,2026-12-10,GPT-6.2 Sol,gpt-6.2-sol,unknown,58.3
+Humanity’s Last Exam Diamond,accuracy,2026-12-10,Gemini 4 Argon,gemini-4-argon,unknown,56.9
+Humanity’s Last Exam Diamond,accuracy,2026-12-10,Claude Opus 5.5,claude-opus-5.5,unknown,54.6
+Humanity’s Last Exam Diamond,accuracy,2026-12-10,GPT-6.1 Sol,gpt-6.1-sol,unknown,53.2
+Humanity’s Last Exam Diamond,accuracy,2026-12-10,Gemini 4 Hydrogen,gemini-4-hydrogen,unknown,52.6
